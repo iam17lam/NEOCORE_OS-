@@ -1,0 +1,38 @@
+# Kernel & Boot
+linux-image-amd64
+linux-headers-amd64
+grub-pc
+grub-efi-amd64-bin
+plymouth
+plymouth-themes
+
+# Desktop Environment (GNOME Minimal)
+gnome-core
+gnome-shell-extensions
+gnome-tweaks
+gnome-control-center
+gnome-terminal
+nautilus
+adwaita-icon-theme-full
+
+# macOS-like Enhancements (Prerequisites)
+# We will download specific themes later, but these engines help
+gtk2-engines-murrine
+gtk2-engines-pixbuf
+sassc
+make
+git
+
+# Network & Utilities
+network-manager-gnome
+pulseaudio
+firefox-esr
+curl
+wget
+vim
+nano
+htop
+neofetch
+unzip
+sudo
+user-setup

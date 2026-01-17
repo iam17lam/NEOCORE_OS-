@@ -1,0 +1,22 @@
+#!/bin/sh
+set -e
+
+# Install WhiteSur GTK Theme
+if [ -d /opt/WhiteSur-gtk-theme ]; then
+    echo "Installing WhiteSur GTK Theme..."
+    cd /opt/WhiteSur-gtk-theme
+    ./install.sh -t all -N glassy -s 220
+fi
+
+# Install WhiteSur Icon Theme
+if [ -d /opt/WhiteSur-icon-theme ]; then
+    echo "Installing WhiteSur Icon Theme..."
+    cd /opt/WhiteSur-icon-theme
+    ./install.sh
+fi
+
+# Set Default Wallpaper (if available)
+# cp /usr/share/backgrounds/whitesur.jpg /usr/share/backgrounds/default.jpg
+
+# Clean up source files to save space (Optional)
+# rm -rf /opt/WhiteSur-gtk-theme /opt/WhiteSur-icon-theme
